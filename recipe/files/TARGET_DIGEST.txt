@@ -1,6 +1,6 @@
-image_manifest_digest=sha256:e3589d79fed0e4da59763994c13da8a3d3459fdbddcb8cd83eee316bf22e233e
-config_digest=sha256:144812e60597e5eaaf2f4be727c85d74fb289d832dd2a4870557855a46d8fcf8
-tag=readystack/python:3.15.2-CE-ubuntu24.04-r7
+image_manifest_digest=sha256:14dcd62d8c8d849100f15b9f3aaef4f4d97cec88069c31f658d24ee204bae4c4
+config_digest=sha256:5c7ef53a55729dd278f7ea3f930f0167a962b6cb28b5291892897e8e172f1a6b
+tag=readystack/python:3.15.2-CE-ubuntu24.04-r8
 probe_port=80
 probe_path=/
 probe_timeout=180

@@ -1,6 +1,6 @@
-# Build kit for `readystack/python:3.15.2-CE-ubuntu24.04-r7`
+# Build kit for `readystack/python:3.15.2-CE-ubuntu24.04-r8`
 
-This archive rebuilds the linux/amd64 image `readystack/python:3.15.2-CE-ubuntu24.04-r7` from its own contents, with the network off, and checks the result against the image digest ReadyStack published, `sha256:e3589d79fed0e4da59763994c13da8a3d3459fdbddcb8cd83eee316bf22e233e` (also in `TARGET_DIGEST.txt`). It holds everything the build needs, not the image itself.
+This archive rebuilds the linux/amd64 image `readystack/python:3.15.2-CE-ubuntu24.04-r8` from its own contents, with the network off, and checks the result against the image digest ReadyStack published, `sha256:14dcd62d8c8d849100f15b9f3aaef4f4d97cec88069c31f658d24ee204bae4c4` (also in `TARGET_DIGEST.txt`). It holds everything the build needs, not the image itself.
 
 Every release of this kit, its recipe and its defect issues are published at https://github.com/readystack-dev/python; the product page is https://readystack.dev/products/python.
 
@@ -9,8 +9,8 @@ Every release of this kit, its recipe and its defect issues are published at htt
 You need linux/amd64 Docker with `buildx` 0.30 or later, `jq` and `tar` (docs/REBUILD.md lists the rest, if any, and the hardware ReadyStack used).
 
 ```
-tar -xpzf ReadyStack-python-3.15.2-CE-ubuntu24.04-r7.tar.gz    # -p keeps each file's mode
-cd 3.15.2-CE-ubuntu24.04-r7
+tar -xpzf ReadyStack-python-3.15.2-CE-ubuntu24.04-r8.tar.gz    # -p keeps each file's mode
+cd 3.15.2-CE-ubuntu24.04-r8
 ./BUILD_OFFLINE.sh            # builds with the network off, from this archive alone
 ./VERIFY_OFFLINE.sh           # compares the rebuilt digest with the published one, then checks the image
 ```
@@ -25,8 +25,8 @@ ReadyStack signs this archive's `rebuild.json` with its release key once the fin
 
 ```
 curl -fsSLo ../cosign.pub https://readystack.dev/keys/cosign.pub
-curl -fsSLo ../ReadyStack-python-3.15.2-CE-ubuntu24.04-r7.rebuild.json.sigstore https://readystack.dev/api/kit/python/3.15.2-CE-ubuntu24.04-r7/files/ReadyStack-python-3.15.2-CE-ubuntu24.04-r7.rebuild.json.sigstore
-python3 docs/rebuild-bundle/rebuild_bundle.py validate . --key ../cosign.pub --signature ../ReadyStack-python-3.15.2-CE-ubuntu24.04-r7.rebuild.json.sigstore
+curl -fsSLo ../ReadyStack-python-3.15.2-CE-ubuntu24.04-r8.rebuild.json.sigstore https://readystack.dev/api/kit/python/3.15.2-CE-ubuntu24.04-r8/files/ReadyStack-python-3.15.2-CE-ubuntu24.04-r8.rebuild.json.sigstore
+python3 docs/rebuild-bundle/rebuild_bundle.py validate . --key ../cosign.pub --signature ../ReadyStack-python-3.15.2-CE-ubuntu24.04-r8.rebuild.json.sigstore
 ```
 
 `validate` needs Python 3 and cosign. Without building anything it checks the signature over `rebuild.json`, every file's checksum, the tree hash over every file's path, mode and content, each base image layout's digest and the builder archive. `verify`, with the same arguments, also rebuilds with the builder's network egress blocked and exits 0 only when the rebuilt digest is the published one (docs/REBUILD.md).

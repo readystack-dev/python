@@ -1,9 +1,9 @@
 {
   "bases": [
     {
-      "digest": "sha256:9a04f13b3f80ef056361e30868593b1cfd2279fe19e4081cb93a90bf56819d6a",
-      "layout": "bases/ubuntu_24.04_9c7f200c07e3.oci",
-      "ref": "ubuntu:24.04@sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289"
+      "digest": "sha256:b7521181b30c566b297c6b60a0a59124213353c05552c67c76285ffef2866486",
+      "layout": "bases/ubuntu_24.04_261d8cb462e9.oci",
+      "ref": "ubuntu:24.04@sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2"
     }
   ],
   "engine": {
@@ -16,16 +16,16 @@
     "context": ".",
     "dockerfile": "Dockerfile.offline.pinned",
     "mtime_policy": "clamp",
-    "source_date_epoch": 1796178210,
-    "tree_hash": "sha256:b082ddeb0fe00a1727e9bf42d1c5155e78eb2e82366d39d2a1bc1d24ea55052f"
+    "source_date_epoch": 1796194262,
+    "tree_hash": "sha256:90473b9f76778e718e75b59876c21b9e06c507fa10ff615a7e36ba3a5ad51de5"
   },
   "probe": {
     "skip": "this image is a language runtime with no long-running service; the digest match above proves the rebuild, and `docker run --rm <image> python3 --version` runs it"
   },
   "schema": "readystack-rebuild-bundle/v0.1",
   "subject": {
-    "config_digest": "sha256:144812e60597e5eaaf2f4be727c85d74fb289d832dd2a4870557855a46d8fcf8",
-    "image_manifest_digest": "sha256:e3589d79fed0e4da59763994c13da8a3d3459fdbddcb8cd83eee316bf22e233e",
-    "name": "docker.io/readystack/python:3.15.2-CE-ubuntu24.04-r7"
+    "config_digest": "sha256:5c7ef53a55729dd278f7ea3f930f0167a962b6cb28b5291892897e8e172f1a6b",
+    "image_manifest_digest": "sha256:14dcd62d8c8d849100f15b9f3aaef4f4d97cec88069c31f658d24ee204bae4c4",
+    "name": "docker.io/readystack/python:3.15.2-CE-ubuntu24.04-r8"
   }
 }

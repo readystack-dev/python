@@ -6,13 +6,13 @@
 
 # Python: ReadyStack build kit
 
-The offline build kit for the Docker image `readystack/python:3.15.2-CE-ubuntu24.04-r7`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
+The offline build kit for the Docker image `readystack/python:3.15.2-CE-ubuntu24.04-r8`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
 
-- Release: [3.15.2-CE-ubuntu24.04-r7](https://github.com/readystack-dev/python/releases/tag/3.15.2-CE-ubuntu24.04-r7)
-- Image: [`docker.io/readystack/python:3.15.2-CE-ubuntu24.04-r7`](https://hub.docker.com/r/readystack/python/tags), manifest digest `sha256:e3589d79fed0e4da59763994c13da8a3d3459fdbddcb8cd83eee316bf22e233e`
+- Release: [3.15.2-CE-ubuntu24.04-r8](https://github.com/readystack-dev/python/releases/tag/3.15.2-CE-ubuntu24.04-r8)
+- Image: [`docker.io/readystack/python:3.15.2-CE-ubuntu24.04-r8`](https://hub.docker.com/r/readystack/python/tags), manifest digest `sha256:14dcd62d8c8d849100f15b9f3aaef4f4d97cec88069c31f658d24ee204bae4c4`
 - Product page: https://readystack.dev/products/python
 - Source and build recipe: https://readystack.dev/products/python/recipe
-- Build trail: https://readystack.dev/products/python/trail/3.15.2-CE-ubuntu24.04-r7
+- Build trail: https://readystack.dev/products/python/trail/3.15.2-CE-ubuntu24.04-r8
 - Defects: this repository's Issues (defects recorded from 25 November 2026 on) and https://readystack.dev/defects.html?product=python
 
 ## The image
@@ -35,7 +35,7 @@ Python is distributed under its upstream licence (Python-2.0); the kit contains 
 
 ## Download
 
-From the [3.15.2-CE-ubuntu24.04-r7 release](https://github.com/readystack-dev/python/releases/tag/3.15.2-CE-ubuntu24.04-r7): `ReadyStack-python-3.15.2-CE-ubuntu24.04-r7.tar.gz` (328.3 MB), SHA-256 `1af30ce82f9fa934c08d3ddb7668ade14bc414482e60c807751c3ee65f4b46f4`.
+From the [3.15.2-CE-ubuntu24.04-r8 release](https://github.com/readystack-dev/python/releases/tag/3.15.2-CE-ubuntu24.04-r8): `ReadyStack-python-3.15.2-CE-ubuntu24.04-r8.tar.gz` (320.3 MB), SHA-256 `275b41b607750d650afa4ddc3cf21815a8f373e81ab92161aa497b3aba2af102`.
 
 ```sh
 sha256sum --check --ignore-missing SHA256SUMS
@@ -47,18 +47,18 @@ The rebuild statement is signed with the ReadyStack release key. Check the signa
 
 ```sh
 cosign verify-blob --key https://readystack.dev/keys/cosign.pub \
-  --bundle ReadyStack-python-3.15.2-CE-ubuntu24.04-r7.rebuild.json.sigstore ReadyStack-python-3.15.2-CE-ubuntu24.04-r7.rebuild.json
+  --bundle ReadyStack-python-3.15.2-CE-ubuntu24.04-r8.rebuild.json.sigstore ReadyStack-python-3.15.2-CE-ubuntu24.04-r8.rebuild.json
 ```
 
 Unpack with `-p` so file modes are kept, then follow the kit's own README.md and docs/REBUILD.md:
 
 ```sh
-tar -xpzf ReadyStack-python-3.15.2-CE-ubuntu24.04-r7.tar.gz
-cd 3.15.2-CE-ubuntu24.04-r7
+tar -xpzf ReadyStack-python-3.15.2-CE-ubuntu24.04-r8.tar.gz
+cd 3.15.2-CE-ubuntu24.04-r8
 less README.md docs/REBUILD.md
 ```
 
-The build trail (`ReadyStack-python-3.15.2-CE-ubuntu24.04-r7.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
+The build trail (`ReadyStack-python-3.15.2-CE-ubuntu24.04-r8.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
 
 ## This repository
 

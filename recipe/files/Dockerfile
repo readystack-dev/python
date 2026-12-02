@@ -1,8 +1,8 @@
 # GENERATED hermetic Python runtime build (--network=none). CPython 3.15.2 is COMPILED here, offline,
 # from python.org's tarball (sha256 re-checked) and the vendored build debs, by the same command the vendor
 # stage ran, linked against Ubuntu's libraries; the runtime takes /usr/local from it and none of the toolchain.
-FROM ubuntu:24.04@sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289 AS cpython
-ARG SOURCE_DATE_EPOCH=1796178210
+FROM ubuntu:24.04@sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2 AS cpython
+ARG SOURCE_DATE_EPOCH=1796194262
 ENV SOURCE_DATE_EPOCH=${SOURCE_DATE_EPOCH}
 COPY vendored/python/debs/ /tmp/cpython-debs/
 COPY vendored/python/Python-3.15.2.tar.xz /tmp/Python-3.15.2.tar.xz
@@ -62,7 +62,7 @@ RUN PIP_DISABLE_PIP_VERSION_CHECK=1 python3 -m pip install --no-index --no-deps 
     python3 -c "import base64,sys; exec(base64.b64decode('CmltcG9ydCBnbG9iLCBqc29uLCBvcywgc2h1dGlsLCBzeXMKc3AsIG1vZCwgY29tcCA9IHN5cy5hcmd2WzE6NF0KdiA9IG9zLnBhdGguam9pbihzcCwgInBpcCIsICJfdmVuZG9yIikKc2h1dGlsLnJtdHJlZShvcy5wYXRoLmpvaW4odiwgbW9kKSkKcmVjID0gZ2xvYi5nbG9iKG9zLnBhdGguam9pbihzcCwgInBpcC0qLmRpc3QtaW5mbyIsICJSRUNPUkQiKSlbMF0Ka2VlcCA9IFtdCmZvciBsbiBpbiBvcGVuKHJlYykucmVhZCgpLnNwbGl0bGluZXMoVHJ1ZSk6CiAgICBmID0gbG4uc3BsaXQoIiwiKVswXQogICAgaWYgZi5zdGFydHN3aXRoKCJwaXAvX3ZlbmRvci8iICsgbW9kICsgIi8iKToKICAgICAgICBjb250aW51ZQogICAgaWYgZi5zdGFydHN3aXRoKCJwaXAtIikgYW5kICIvbGljZW5zZXMvc3JjL3BpcC9fdmVuZG9yLyIgKyBtb2QgKyAiLyIgaW4gZjoKICAgICAgICBsaWMgPSBvcy5wYXRoLmpvaW4oc3AsIGYpCiAgICAgICAgaWYgb3MucGF0aC5leGlzdHMobGljKToKICAgICAgICAgICAgb3MucmVtb3ZlKGxpYykKICAgICAgICBjb250aW51ZQogICAga2VlcC5hcHBlbmQobG4pCm9wZW4ocmVjLCAidyIpLndyaXRlKCIiLmpvaW4oa2VlcCkpCnZ0ID0gb3MucGF0aC5qb2luKHYsICJ2ZW5kb3IudHh0IikKdmwgPSBvcGVuKHZ0KS5yZWFkKCkuc3BsaXRsaW5lcyhUcnVlKQpvcGVuKHZ0LCAidyIpLndyaXRlKCIiLmpvaW4obCBmb3IgbCBpbiB2bCBpZiBub3QgbC5zdGFydHN3aXRoKGNvbXAgKyAiPT0iKSkpCmJwID0gb3MucGF0aC5qb2luKHYsICJib20uY2R4Lmpzb24iKQpiID0ganNvbi5sb2FkKG9wZW4oYnApKQpnb25lID0ge2NbImJvbS1yZWYiXSBmb3IgYyBpbiBiWyJjb21wb25lbnRzIl0gaWYgY1sibmFtZSJdID09IGNvbXB9CmJbImNvbXBvbmVudHMiXSA9IFtjIGZvciBjIGluIGJbImNvbXBvbmVudHMiXSBpZiBjWyJib20tcmVmIl0gbm90IGluIGdvbmVdCmJbImRlcGVuZGVuY2llcyJdID0gW3sqKmQsICJkZXBlbmRzT24iOiBbciBmb3IgciBpbiBkWyJkZXBlbmRzT24iXSBpZiByIG5vdCBpbiBnb25lXX0gaWYgImRlcGVuZHNPbiIgaW4gZCBlbHNlIGQKICAgICAgICAgICAgICAgICAgICAgZm9yIGQgaW4gYlsiZGVwZW5kZW5jaWVzIl0gaWYgZFsicmVmIl0gbm90IGluIGdvbmVdCm9wZW4oYnAsICJ3Iikud3JpdGUoanNvbi5kdW1wcyhiLCBpbmRlbnQ9Miwgc29ydF9rZXlzPVRydWUpICsgIlxuIikKYXNzZXJ0IGdvbmUgYW5kIG5vdCBvcy5wYXRoLmV4aXN0cyhvcy5wYXRoLmpvaW4odiwgbW9kKSksICJwaXBfdmVuZG9yX2Ryb3A6IG5vdGhpbmcgd2FzIGRyb3BwZWQiCmFzc2VydCBjb21wIG5vdCBpbiBvcGVuKGJwKS5yZWFkKCkgYW5kIGNvbXAgKyAiPT0iIG5vdCBpbiBvcGVuKHZ0KS5yZWFkKCkK').decode())" /usr/local/lib/python3.15/site-packages pkg_resources setuptools && \
     python3 -m compileall -q --invalidation-mode checked-hash /usr/local/lib/python3.15/site-packages && \
     rm -rf /tmp/wheelhouse && python3 -m pip --version
-FROM ubuntu:24.04@sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289
+FROM ubuntu:24.04@sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2
 ENV DEBIAN_FRONTEND=noninteractive LANG=C.UTF-8 PATH=/home/python/.local/bin:/usr/local/bin:/usr/local/sbin:/usr/sbin:/usr/bin:/sbin:/bin
 COPY --from=cpython /usr/local/ /usr/local/
 RUN --mount=type=bind,source=vendored/debs,target=/tmp/debs \
@@ -74,7 +74,7 @@ RUN --mount=type=bind,source=vendored/debs,target=/tmp/debs \
     ldconfig && \
     rm -rf /var/lib/apt/lists/* \
            /var/log/dpkg.log /var/log/alternatives.log /var/log/apt /var/cache/ldconfig/aux-cache /var/cache/fontconfig
-ARG SOURCE_DATE_EPOCH=1796178210
+ARG SOURCE_DATE_EPOCH=1796194262
 RUN groupadd -r python && useradd -r -g python -d /home/python -m python && \
     : "${SOURCE_DATE_EPOCH:?SOURCE_DATE_EPOCH must be set for a reproducible build}" && \
     sed -ri "s/^([^:]*:[^:]*):[0-9]*:/\1:$((SOURCE_DATE_EPOCH/86400)):/" /etc/shadow && \
@@ -83,7 +83,7 @@ LABEL org.opencontainers.image.licenses="Python-2.0"
 LABEL org.opencontainers.image.title="Python"
 LABEL org.opencontainers.image.source="https://github.com/readystack-dev/python"
 LABEL org.opencontainers.image.description="CPython 3.15.2 language runtime, built from source, non-root"
-LABEL org.opencontainers.image.version="3.15.2-CE-ubuntu24.04-r7"
+LABEL org.opencontainers.image.version="3.15.2-CE-ubuntu24.04-r8"
 LABEL org.opencontainers.image.revision="5e58eaad7c58df58dfa8ea549c87996e01dd1077"
 LABEL readystack.upstream.source="https://github.com/python/cpython"
 LABEL org.opencontainers.image.url="https://readystack.dev/products/python"
