@@ -16,16 +16,16 @@
     "context": ".",
     "dockerfile": "Dockerfile.offline.pinned",
     "mtime_policy": "clamp",
-    "source_date_epoch": 1795644296,
-    "tree_hash": "sha256:d37ce21e617c30d786876f2a2aef072c34e329fcc912f8e9983ce0adb08fee45"
+    "source_date_epoch": 1796178210,
+    "tree_hash": "sha256:b082ddeb0fe00a1727e9bf42d1c5155e78eb2e82366d39d2a1bc1d24ea55052f"
   },
   "probe": {
     "skip": "this image is a language runtime with no long-running service; the digest match above proves the rebuild, and `docker run --rm <image> python3 --version` runs it"
   },
   "schema": "readystack-rebuild-bundle/v0.1",
   "subject": {
-    "config_digest": "sha256:17a4a1ea864dcbf9684b54a27a23293898a6e8d45554839043816bb9c13b4a75",
-    "image_manifest_digest": "sha256:0618c30e949f3999fe740e261d61afb259fc8a73dbac8c30700816fb355ac9fc",
-    "name": "docker.io/readystack/python:3.15.2-CE-ubuntu24.04-r6"
+    "config_digest": "sha256:144812e60597e5eaaf2f4be727c85d74fb289d832dd2a4870557855a46d8fcf8",
+    "image_manifest_digest": "sha256:e3589d79fed0e4da59763994c13da8a3d3459fdbddcb8cd83eee316bf22e233e",
+    "name": "docker.io/readystack/python:3.15.2-CE-ubuntu24.04-r7"
   }
 }

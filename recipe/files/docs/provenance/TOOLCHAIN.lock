@@ -16,13 +16,13 @@
       "reason": "UBUNTU-CVE-2026-84243: libc6 2.39-0ubuntu8.9 -> 2.39-0ubuntu8.12"
     },
     {
-      "min_version": "2.6.1-2ubuntu0.7",
+      "min_version": "2.6.1-2ubuntu0.8",
       "package": "libexpat1",
-      "reason": "USN-9196-1: libexpat1 2.6.1-2ubuntu0.6 -> 2.6.1-2ubuntu0.7"
+      "reason": "USN-9276-1: libexpat1 2.6.1-2ubuntu0.7 -> 2.6.1-2ubuntu0.8"
     }
   ],
   "build_method": "source-rebuild-python",
-  "chain_id": 1271,
+  "chain_id": 1332,
   "dep_bumps": [
     {
       "module": "pip",
@@ -60,9 +60,9 @@
     "python_version": "3.15",
     "ref": "v3.15.2",
     "repo": "https://github.com/python/cpython",
-    "source_date_epoch": 1795644296,
+    "source_date_epoch": 1796178210,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release 3.15.2-CE-ubuntu24.04-r6 was cut (2026-11-25T22:04:56Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 5e58eaad7c58, dated 2026-10-25T16:57:51Z (source.commit_epoch).",
+    "source_date_epoch_provenance": "the time release 3.15.2-CE-ubuntu24.04-r7 was cut (2026-12-02T02:23:30Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 5e58eaad7c58, dated 2026-10-25T16:57:51Z (source.commit_epoch).",
     "vendored_deps": true
   },
   "version": "3.15.2"
