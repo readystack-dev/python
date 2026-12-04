@@ -1,4 +1,4 @@
-# Provenance — Python (`3.15.2-CE-ubuntu24.04-r8`)
+# Provenance — Python (`3.15.2-CE-ubuntu24.04-r9`)
 
 Every item below is copied from a record in this archive; the record is named in brackets.
 
@@ -13,18 +13,18 @@ Every item below is copied from a record in this archive; the record is named in
 
 - Method: `source-rebuild-python`; base image `ubuntu:24.04`
 - Compiled with `--network=none` from vendored source, dependencies and base images; BuildKit pinned to `moby/buildkit:v0.31.2` (shipped in `toolchain/`).
-- SOURCE_DATE_EPOCH: `1796194262` [`SOURCE_DATE_EPOCH.txt`]
+- SOURCE_DATE_EPOCH: `1796393179` [`SOURCE_DATE_EPOCH.txt`]
 - Frozen inputs: [`docs/provenance/FREEZE_MANIFEST.json`], build recipe: [`docs/provenance/BUILD_RECIPE.json`].
 
 ## Output
 
-- Published image: `readystack/python:3.15.2-CE-ubuntu24.04-r8` — index digest `sha256:bead3d6de91cc5de61a12b5f5d023e2e996e37e25f8207cd6007699c70c55b8e` [`docs/provenance/LOCKED_DIGEST.txt`]
-- linux/amd64 image digest `sha256:14dcd62d8c8d849100f15b9f3aaef4f4d97cec88069c31f658d24ee204bae4c4` — reproduced from this archive before publishing [`docs/provenance/REPRO_VERIFICATION.json`].
+- Published image: `readystack/python:3.15.2-CE-ubuntu24.04-r9` — index digest `sha256:3978b84eb7abc3d2dd71051cd232c1bd7a66170b251872e9c730e7f74d2d7302` [`docs/provenance/LOCKED_DIGEST.txt`]
+- linux/amd64 image digest `sha256:2b39d93b690f8e8c607a2768138709ed460a13b4dab0ae0440e4e8cdbdc2fdc8` — reproduced from this archive before publishing [`docs/provenance/REPRO_VERIFICATION.json`].
 
 ## Attestations and signature
 
 - SBOM + SLSA provenance attached to the image: attached: an SPDX SBOM and SLSA v1 provenance [`docs/provenance/SCOUT_VERDICT.json`]
-- cosign signature by the ReadyStack release key: verified before publishing. Check it: `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/python:3.15.2-CE-ubuntu24.04-r8`
+- cosign signature by the ReadyStack release key: verified before publishing. Check it: `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/python:3.15.2-CE-ubuntu24.04-r9`
 
 ## Pinned inputs, and why
 
@@ -32,5 +32,5 @@ Every item below is copied from a record in this archive; the record is named in
 
 ## Build trail
 
-- How this release passed through the ReadyStack harness, record by record (every chain, drive, stage, review round, defect and check, each naming the record it is copied from): `ReadyStack-python-3.15.2-CE-ubuntu24.04-r8.trail.json`, published beside this archive and signed with the release key (`ReadyStack-python-3.15.2-CE-ubuntu24.04-r8.trail.json.sigstore`), and readable at https://readystack.dev/products/python/trail/3.15.2-CE-ubuntu24.04-r8.
+- How this release passed through the ReadyStack harness, record by record (every chain, drive, stage, review round, defect and check, each naming the record it is copied from): `ReadyStack-python-3.15.2-CE-ubuntu24.04-r9.trail.json`, published beside this archive and signed with the release key (`ReadyStack-python-3.15.2-CE-ubuntu24.04-r9.trail.json.sigstore`), and readable at https://readystack.dev/products/python/trail/3.15.2-CE-ubuntu24.04-r9.
 
